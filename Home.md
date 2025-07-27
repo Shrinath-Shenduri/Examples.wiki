@@ -1,3 +1,3 @@
 Welcome to the Examples wiki!
 
-![Bird]
+![Bird](download.jpg)
